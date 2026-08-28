@@ -20,7 +20,7 @@ export default function Home() {
   return (
     <main>
       <header className="site-header">
-        <a className="brand" href="#top" aria-label="디지털라이프코칭센터 홈"><span className="brand-mark">DLC</span><span>디지털라이프코칭센터</span></a>
+        <a className="brand" href="#top" aria-label="디지털라이프코칭센터 홈"><span className="brand-en">Digital Life<br />Coaching Center</span><span className="brand-ko">디지털라이프코칭센터</span></a>
         <nav aria-label="주요 메뉴"><a href="#programs">프로그램</a><a href="#cases">교육 사례</a><a href="#about">강사 소개</a><a href="#contact" className="nav-cta">강의 문의</a></nav>
       </header>
 
@@ -70,7 +70,7 @@ export default function Home() {
         <p className="eyebrow">EDUCATION INQUIRY</p><h2>우리 기관에 맞는<br />AI 교육을 함께 설계해보세요.</h2><p>대상, 인원, 희망 일정과 교육 목표를 알려주시면<br />목적에 맞는 프로그램을 제안드립니다.</p><div className="contact-actions"><a className="button contact-primary" href="mailto:soyuz.earth@gmail.com">이메일로 문의하기</a><a className="button contact-secondary" href="tel:01090832827">010-9083-2827</a></div><span className="contact-email">soyuz.earth@gmail.com</span>
       </section>
 
-      <footer><div><a className="brand footer-brand" href="#top"><span className="brand-mark">DLC</span><span>디지털라이프코칭센터</span></a><p>AI를 삶과 일의 변화로 연결하는 교육 파트너</p></div><div className="footer-right"><p>김미진 · 디지털라이프코칭센터 대표</p><p>© 2026 Digital Life Coaching Center</p></div></footer>
+      <footer><div><a className="brand footer-brand" href="#top"><span className="brand-en">Digital Life<br />Coaching Center</span><span className="brand-ko">디지털라이프코칭센터</span></a><p>AI를 삶과 일의 변화로 연결하는 교육 파트너</p></div><div className="footer-right"><p>김미진 · 디지털라이프코칭센터 대표</p><p>© 2026 Digital Life Coaching Center</p></div></footer>
     </main>
   );
 }
