@@ -34,7 +34,7 @@ export default function Home() {
         <aside className="profile-card" aria-label="강사 소개">
           <div className="profile-topline"><span>대표 강사</span><span className="status-dot">강의 문의 가능</span></div>
           <div className="profile-photo-wrap">
-            <img className="profile-photo" src="/kim-mijin-profile.jpg" alt="김미진 디지털라이프코칭센터 대표 강사" />
+            <img className="profile-photo" src="/kim-mijin-profile-ivory.png" alt="김미진 디지털라이프코칭센터 대표 강사" />
           </div>
           <h2>김미진</h2><p>AI 활용·디지털 미디어 교육 전문가</p>
           <dl><div><dt>현재</dt><dd>디지털라이프코칭센터 대표</dd></div><div><dt>전문</dt><dd>AI 활용 · 콘텐츠 제작 · 미디어 리터러시</dd></div><div><dt>저서</dt><dd>《인공지능 라이프 코칭》 외 2권</dd></div></dl>
