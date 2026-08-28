@@ -6,12 +6,12 @@ const programs = [
 ];
 
 const cases = [
-  { type: 'AI 창작·출판', title: '시민 작가 AI 동화책 제작', result: '스토리 기획부터 이미지 생성, 편집과 POD 출판까지', client: '용인수지도서관 · 강남시니어플라자 외' },
-  { type: 'AI 콘텐츠', title: '브랜드 홍보영상 프로젝트', result: 'SDGs 브랜드 기획과 AI 이미지·영상 결과물 제작', client: '한국언론진흥재단 · 고양시청소년재단 외' },
-  { type: 'AI 실무 활용', title: 'AI로 설계하는 디지털라이프', result: '퇴직 이후의 삶과 활동을 AI 도구로 구체화', client: '한국생산성본부 · 한국폴리텍대학 외' },
-  { type: '청년 커리어', title: 'AI와 함께 쓰는 자기소개서', result: '경험 분석부터 직무 맞춤형 자기소개서 완성', client: '하나금융그룹 · 인하대학교 외' },
-  { type: '문화예술', title: 'AI 캔버스에 시를 그리다', result: '글쓰기, 시화 제작, 시화집 발간과 전시 연계', client: '서수원도서관 · 동작구립도서관 외' },
-  { type: '교사·교육자 연수', title: '교육자를 위한 AI 리터러시', result: '수업 현장에 적용하는 AI 활용과 미디어 교육 사례', client: '서울시교육청 · 한국청소년활동진흥원 외' },
+  { type: 'AI 창작·출판', title: '시민 작가 AI 동화책 제작', result: '스토리 기획부터 이미지 생성, 편집과 POD 출판까지', client: '용인수지도서관 · 강남시니어플라자 · 오송종합사회복지센터 · 서초구립종합사회복지관 · 수원호매실도서관 외 다수' },
+  { type: 'AI 콘텐츠', title: '브랜드 홍보영상 프로젝트', result: 'SDGs 브랜드 기획과 AI 이미지·영상 결과물 제작', client: '한국언론진흥재단 · 고양시청소년재단 · 구로여성인력개발센터 · 군포시미디어센터 · 가람도서관 외 다수' },
+  { type: 'AI 실무 활용', title: 'AI로 설계하는 디지털라이프', result: '퇴직 이후의 삶과 활동을 AI 도구로 구체화', client: '한국생산성본부 · 한국폴리텍대학 · 김포풍무도서관 · 용인시평생학습관 · 강남평생학습센터 외 다수' },
+  { type: '청년 커리어', title: 'AI와 함께 쓰는 자기소개서', result: '경험 분석부터 직무 맞춤형 자기소개서 완성', client: '하나금융그룹 · 인하대학교 · 대구경북첨단벤처기업연합회 외' },
+  { type: '문화예술', title: 'AI 캔버스에 시를 그리다', result: '글쓰기, 시화 제작, 시화집 발간과 전시 연계', client: '서수원도서관 · 동작구립 까망돌도서관 · 강남구립 역삼도서관 · 쌍문채움도서관 · 서울시교육청 도봉도서관 외 다수' },
+  { type: '교사·교육자 연수', title: '교육자를 위한 AI 리터러시', result: '수업 현장에 적용하는 AI 활용과 미디어 교육 사례', client: '서울시교육청 교육연수원 · 인천광역시교육청 · 경기도교육연수원 · 한국청소년활동진흥원 · 한국언론진흥재단 · 대전광역시교육청 외 다수' },
 ];
 
 const credentials = ['한국언론진흥재단 미디어교육사 1급', '서울시교육청 교육연수원 우수강사', '한국도서관협회 「길 위의 인문학」 강사', 'Prompt Engineering for ChatGPT 수료'];
@@ -59,7 +59,7 @@ export default function Home() {
         <div className="case-grid">{cases.map((item, index) => <article className="case-card" key={item.title}><div className="case-index">0{index + 1}</div><p className="case-type">{item.type}</p><h3>{item.title}</h3><p className="case-result">{item.result}</p><p className="case-client">{item.client}</p></article>)}</div>
       </section>
 
-      <section className="logo-band" aria-label="주요 출강 기관"><p>함께한 주요 기관</p><div><span>한국생산성본부</span><span>한국폴리텍대학</span><span>서울시교육청</span><span>한국언론진흥재단</span><span>한국청소년활동진흥원</span><span>인하대학교</span></div></section>
+      <section className="logo-band" aria-label="주요 출강 기관"><p>함께한 주요 기관</p><div><span>서울특별시교육청 교육연수원</span><span>인천광역시교육청</span><span>경기도교육연수원</span><span>한국생산성본부</span><span>한국폴리텍대학</span><span>한국언론진흥재단</span><span>한국청소년활동진흥원</span><span>한국도서관협회</span><span>한국전파진흥원(RAPA)</span><span>한국문화예술교육진흥원</span><span>아산나눔재단</span><span>하나금융그룹</span><span>인하대학교</span><span>국민대학교</span><span>호남대학교</span><span>고양시청소년재단</span></div></section>
 
       <section className="section about" id="about">
         <div className="about-main"><p className="eyebrow">ABOUT THE INSTRUCTOR</p><h2>기술과 교육,<br /><em>두 현장을 이해하는 강사</em></h2><p className="about-lead">개발자로 시작해 디지털 리터러시 교육 연구와 현장 강의를 이어왔습니다. 기술의 원리를 이해하면서도 비전공자의 막막함을 알기에, 어렵지 않고 실제로 써먹을 수 있는 교육을 만듭니다.</p><div className="career-line"><div><strong>10년</strong><span>소프트웨어 개발 경험</span></div><div><strong>2018–현재</strong><span>디지털·미디어 교육 연구와 강의</span></div><div><strong>2023–현재</strong><span>디지털라이프코칭센터 대표</span></div></div></div>
