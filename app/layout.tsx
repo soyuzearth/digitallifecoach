@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   description: '공공기관·교육기관 맞춤형 AI 활용, 콘텐츠 제작, 디지털 미디어 리터러시 교육',
   openGraph: {
     title: '김미진 | AI·디지털 교육 전문가',
-    description: 'AI를 배우는 시간을, 변화가 시작되는 경험으로. 기관 맞춤형 AI·디지털 교육',
+    description: 'AI 경험을 설계합니다. 기술을 이해로, 배움을 현장의 실행과 결과로 연결합니다.',
     url: 'https://digitallifecoach.kr',
     siteName: '디지털라이프코칭센터',
     locale: 'ko_KR',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: '김미진 | AI·디지털 교육 전문가',
-    description: 'AI를 배우는 시간을, 변화가 시작되는 경험으로.',
+    description: 'AI 경험을 설계합니다. 기술을 이해로, 배움을 현장의 실행과 결과로 연결합니다.',
     images: ['/og.png'],
   },
 };
