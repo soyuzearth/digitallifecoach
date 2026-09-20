@@ -6,10 +6,10 @@ const programs = [
 ];
 
 const cases = [
-  { type: 'AI 실무 활용', title: '공고에서 홍보 숏폼 기획안까지', result: '공고 분석, 대상자 정의, 프롬프트 설계부터 AI 이미지·영상 제작 기획까지', client: '고양산업진흥원' },
+  { type: 'AI 실무 활용', title: '프롬프트 설계부터 보고서까지', result: '업무에 필요한 질문과 프롬프트를 설계하고, 자료 조사·보고서 작성과 AI 홍보 영상 제작 기획까지 연결', client: '고양산업진흥원 · 한국생산성본부 · 한국폴리텍대학' },
   { type: 'AI 콘텐츠', title: '브랜드 홍보영상 프로젝트', result: '기관의 목적과 메시지를 정리해 AI 이미지·영상 홍보 결과물 제작', client: '한국언론진흥재단 · 고양시청소년재단 · 구로여성인력개발센터 · 군포시미디어센터 · 가람도서관 외 다수' },
   { type: '청년 커리어', title: 'AI와 함께 쓰는 자기소개서', result: '경험 분석부터 직무 맞춤형 자기소개서와 지원 전략 완성', client: '하나금융그룹 · 인하대학교 · 대구경북첨단벤처기업연합회 외' },
-  { type: 'AI 실무 활용', title: 'AI로 설계하는 디지털라이프', result: '퇴직 이후의 삶과 활동을 AI 도구로 구체화', client: '한국생산성본부 · 한국폴리텍대학 · 김포풍무도서관 · 용인시평생학습관 · 강남평생학습센터 외 다수' },
+  { type: 'AI 실무 활용', title: 'AI로 설계하는 디지털라이프', result: '퇴직 이후의 삶과 활동을 AI 도구로 구체화', client: '김포풍무도서관 · 용인시평생학습관 · 강남평생학습센터 외 다수' },
   { type: '교사·교육자 연수', title: '교육자를 위한 AI 리터러시', result: '수업 현장에 적용하는 AI 활용과 미디어 교육 사례', client: '서울시교육청 교육연수원 · 인천광역시교육청 · 경기도교육연수원 · 한국청소년활동진흥원 · 한국언론진흥재단 · 대전광역시교육청 외 다수' },
   { type: 'AI 창작·출판', title: '시민 작가 AI 동화책 제작', result: '스토리 기획부터 이미지 생성, 편집과 POD 출판까지', client: '용인수지도서관 · 강남시니어플라자 · 오송종합사회복지센터 · 서초구립종합사회복지관 · 수원호매실도서관 외 다수' },
 ];
@@ -37,7 +37,7 @@ export default function Home() {
             <img className="profile-photo" src="/kim-mijin-profile-ivory.png" alt="김미진 디지털라이프코칭센터 대표 강사" />
           </div>
           <h2>김미진</h2><p>AI 활용·디지털 미디어 교육 전문가</p>
-          <dl><div><dt>현재</dt><dd>디지털라이프코칭센터 대표</dd></div><div><dt>전문</dt><dd>AI 실무 · 업무 생산성 향상 · 콘텐츠 제작 · 미디어 리터러시</dd></div><div><dt>저서</dt><dd>《인공지능 라이프 코칭》 외 2권</dd></div></dl>
+          <dl><div><dt>현재</dt><dd>디지털라이프코칭센터 대표</dd></div><div><dt>전문</dt><dd>AI 실무 · 업무 생산성 향상 · 콘텐츠 제작</dd></div><div><dt>저서</dt><dd>《인공지능 라이프 코칭》 외 2권</dd></div></dl>
         </aside>
       </section>
 
@@ -46,12 +46,12 @@ export default function Home() {
       </section>
 
       <section className="programs section" id="programs">
-        <div className="section-heading"><div><p className="eyebrow">SIGNATURE PROGRAMS</p><h2>기관의 목적에 맞는<br />실전형 AI 교육</h2></div><p>직장인과 실무자가 교육 다음 날 바로 써볼 수 있도록<br />반복 업무와 실제 업무 결과물을 중심으로 설계합니다.</p></div>
+        <div className="section-heading"><div><p className="eyebrow">SIGNATURE PROGRAMS</p><h2>기관의 목적에 맞는<br />실전형 AI 교육</h2></div><p>교육 대상과 목표, 운영 시간에 맞춰<br />특강부터 다회차 프로젝트까지 설계합니다.</p></div>
         <div className="program-grid">{programs.map((program) => <article className="program-card" key={program.number}><div className="program-card-top"><span className="program-number">{program.number}</span><span className="program-meta">{program.meta}</span></div><h3>{program.title}</h3><strong>{program.lead}</strong><p>{program.description}</p><ul aria-label="추천 대상">{program.tags.map((tag) => <li key={tag}>{tag}</li>)}</ul></article>)}</div>
       </section>
 
       <section className="method-section">
-        <div className="section method-inner"><div className="method-intro"><p className="eyebrow light">TEACHING PRINCIPLES</p><h2>쉬운 이해에서<br />실제 실행까지</h2><p>기술을 설명하는 강의를 넘어, 참여자가 직접 해보고 자신만의 결과를 완성하도록 설계합니다.</p></div><ol className="method-list"><li><span>01</span><div><h3>직장인의 업무 언어로 설명합니다</h3><p>직장인과 실무자의 업무 흐름에 맞춰 문서 작성, 자료 조사, 회의 정리, 홍보 기획 등 바로 적용할 사례로 설명합니다.</p></div></li><li><span>02</span><div><h3>직접 만드는 과정으로 진행합니다</h3><p>듣고 끝나는 교육이 아니라 기획안, 보고서, 자기소개서, 홍보 영상과 같은 업무 결과물을 완성합니다.</p></div></li><li><span>03</span><div><h3>대상과 목적에 맞춰 난이도를 조정합니다</h3><p>청소년, 교사, 신중년과 시니어까지 디지털 경험을 살피고, 저작권·팩트체크·개인정보 보호도 함께 다룹니다.</p></div></li></ol></div>
+        <div className="section method-inner"><div className="method-intro"><p className="eyebrow light">TEACHING PRINCIPLES</p><h2>쉬운 이해에서<br />실제 실행까지</h2><p>기술을 설명하는 강의를 넘어, 참여자가 직접 해보고 자신만의 결과를 완성하도록 설계합니다.</p></div><ol className="method-list"><li><span>01</span><div><h3>대상의 언어로 설명합니다</h3><p>공공기관과 기업 실무에서 활용할 수 있도록 직장인의 업무 흐름과 익숙한 사례를 바탕으로 설명합니다.</p></div></li><li><span>02</span><div><h3>직접 만드는 과정으로 진행합니다</h3><p>듣고 끝나는 교육이 아니라 기획안, 보고서, 자기소개서, 홍보 영상과 같은 업무 결과물을 완성합니다.</p></div></li><li><span>03</span><div><h3>대상과 목적에 맞춰 난이도를 조정합니다</h3><p>청소년, 교사, 신중년과 시니어까지 디지털 경험을 살피고, 저작권·팩트체크·개인정보 보호도 함께 다룹니다.</p></div></li></ol></div>
       </section>
 
       <section className="section cases" id="cases">
