@@ -46,7 +46,7 @@ export default function Home() {
       </section>
 
       <section className="programs section" id="programs">
-        <div className="section-heading"><div><p className="eyebrow">SIGNATURE PROGRAMS</p><h2>기관의 목적에 맞는<br />실전형 AI 교육</h2></div><p>교육 대상과 목표, 운영 시간에 맞춰<br />특강부터 다회차 프로젝트까지 설계합니다.</p></div>
+        <div className="section-heading"><div><p className="eyebrow">SIGNATURE PROGRAMS</p><h2>기관의 목적에 맞는<br />실전형 AI 교육</h2></div><div className="section-heading-side"><p>교육 대상과 목표, 운영 시간에 맞춰<br />특강부터 다회차 프로젝트까지 설계합니다.</p><a className="curriculum-link" href="https://slashpage.com/aistory" target="_blank" rel="noreferrer">교육 커리큘럼 보기 <span aria-hidden="true">↗</span></a></div></div>
         <div className="program-grid">{programs.map((program) => <article className="program-card" key={program.number}><div className="program-card-top"><span className="program-number">{program.number}</span><span className="program-meta">{program.meta}</span></div><h3>{program.title}</h3><strong>{program.lead}</strong><p>{program.description}</p><ul aria-label="추천 대상">{program.tags.map((tag) => <li key={tag}>{tag}</li>)}</ul></article>)}</div>
       </section>
 
