@@ -29,7 +29,7 @@ export default function Home() {
           <p className="eyebrow">APPLIED AI · DIGITAL LITERACY</p>
           <h1>AI 경험을<br /><em>설계합니다</em></h1>
           <p className="hero-description">기술을 이해로, 배움을 현장의<br />실행과 결과로 연결합니다.</p>
-          <div className="hero-actions"><a href="#programs" className="button button-primary">교육 프로그램 보기</a><a href="#contact" className="button button-secondary">맞춤 교육 문의</a></div>
+          <div className="hero-actions"><a href="https://slashpage.com/aistory" className="button button-primary curriculum-cta" target="_blank" rel="noopener noreferrer" aria-label="교육 커리큘럼 보기 (새 창)">교육 커리큘럼 보기 <span aria-hidden="true">↗</span></a><a href="#contact" className="button button-secondary">맞춤 교육 문의</a></div>
         </div>
         <aside className="profile-card" aria-label="강사 소개">
           <div className="profile-topline"><span>대표 강사</span><span className="status-dot">강의 문의 가능</span></div>
@@ -46,7 +46,7 @@ export default function Home() {
       </section>
 
       <section className="programs section" id="programs">
-        <div className="section-heading"><div><p className="eyebrow">SIGNATURE PROGRAMS</p><h2>기관의 목적에 맞는<br />실전형 AI 교육</h2></div><div className="section-heading-side"><p>교육 대상과 목표, 운영 시간에 맞춰<br />특강부터 다회차 프로젝트까지 설계합니다.</p><a className="curriculum-link" href="https://slashpage.com/aistory" target="_blank" rel="noreferrer">교육 커리큘럼 보기 <span aria-hidden="true">↗</span></a></div></div>
+        <div className="section-heading"><div><p className="eyebrow">SIGNATURE PROGRAMS</p><h2>기관의 목적에 맞는<br />실전형 AI 교육</h2></div><div className="section-heading-side"><p>교육 대상과 목표, 운영 시간에 맞춰<br />특강부터 다회차 프로젝트까지 설계합니다.</p><div className="curriculum-callout"><p className="curriculum-hint">과정별 교육 내용과 운영 구성을 확인하세요</p><a className="curriculum-link" href="https://slashpage.com/aistory" target="_blank" rel="noopener noreferrer" aria-label="교육 커리큘럼 보기 (새 창)">교육 커리큘럼 보기 <span aria-hidden="true">↗</span></a></div></div></div>
         <div className="program-grid">{programs.map((program) => <article className="program-card" key={program.number}><div className="program-card-top"><span className="program-number">{program.number}</span><span className="program-meta">{program.meta}</span></div><h3>{program.title}</h3><strong>{program.lead}</strong><p>{program.description}</p><ul aria-label="추천 대상">{program.tags.map((tag) => <li key={tag}>{tag}</li>)}</ul></article>)}</div>
       </section>
 
