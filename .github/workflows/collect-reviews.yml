@@ -2,7 +2,7 @@ name: 블로그 새 후기 수집
 
 on:
   schedule:
-    - cron: '0 22 * * *' # 매일 한국 시간 오전 7시
+    - cron: '0 0 1 * *' # 매달 1일 한국 시간 오전 9시
   workflow_dispatch:
 
 permissions:
