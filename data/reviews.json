@@ -1,0 +1,518 @@
+[
+  {
+    "title": "[시니어 AI 활용 교육] 스마트폰에서 바이브코딩 체험하기",
+    "date": "2026-11-27",
+    "link": "https://blog.naver.com/bingomijin/224494903074",
+    "targets": [
+      "library"
+    ],
+    "topics": [
+      "vibe"
+    ],
+    "show": true
+  },
+  {
+    "title": "[용인보라도서관] AI와 함께하는 시와 그림의 만남, 나를 꺼내보는 시간입니다",
+    "date": "2026-11-23",
+    "link": "https://blog.naver.com/bingomijin/224487240461",
+    "targets": [
+      "library"
+    ],
+    "topics": [
+      "creative"
+    ],
+    "show": true
+  },
+  {
+    "title": "[초등 AI 활용 방학 특강] AI 뮤직비디오 만들기, 손글씨 활동과 팀 협업을 배워요",
+    "date": "2026-11-19",
+    "link": "https://blog.naver.com/bingomijin/224482824911",
+    "targets": [
+      "youth"
+    ],
+    "topics": [
+      "creative"
+    ],
+    "show": true
+  },
+  {
+    "title": "[초등 AI 크리에이터] 나만의 AI 캐릭터 굿즈, 슈링클스로 만들기",
+    "date": "2026-11-17",
+    "link": "https://blog.naver.com/bingomijin/224479875828",
+    "targets": [
+      "youth"
+    ],
+    "topics": [
+      "creative"
+    ],
+    "show": true
+  },
+  {
+    "title": "AI 아트 원데이 클래스, 2027 새해 나만의 다짐 북커버로 만들기",
+    "date": "2026-11-15",
+    "link": "https://blog.naver.com/bingomijin/224477328264",
+    "targets": [
+      "library"
+    ],
+    "topics": [
+      "creative"
+    ],
+    "show": true
+  },
+  {
+    "title": "대학생, 청소년을 위한 AI 학습 활용법 - 챗GPT 프로젝트부터 클로드, 제미나이 스킬(Skill)까지",
+    "date": "2026-11-11",
+    "link": "https://blog.naver.com/bingomijin/224473463941",
+    "targets": [
+      "univ",
+      "youth"
+    ],
+    "topics": [
+      "study"
+    ],
+    "show": true
+  },
+  {
+    "title": "AI와 시쓰기 이렇게 했어요. ft, 보리차 - 김미진",
+    "date": "2026-11-09",
+    "link": "https://blog.naver.com/bingomijin/224469367456",
+    "targets": [
+      "library"
+    ],
+    "topics": [
+      "creative"
+    ],
+    "show": false
+  },
+  {
+    "title": "[고산청소년센터 청소년 AI 활용 교육] 챗GPT에게 질문만 하시나요?  나만의 AI 학습 도구 만들기",
+    "date": "2026-11-05",
+    "link": "https://blog.naver.com/bingomijin/224466141513",
+    "targets": [
+      "youth"
+    ],
+    "topics": [
+      "study"
+    ],
+    "show": true
+  },
+  {
+    "title": "[AI와 자기소개서 쓰기] 챗GPT 프로젝트와 메타 프롬프트 활용하기, AI로 쓴 글을 기업에서 알 수 있나요?",
+    "date": "2026-11-04",
+    "link": "https://blog.naver.com/bingomijin/224463626307",
+    "targets": [
+      "univ"
+    ],
+    "topics": [
+      "resume"
+    ],
+    "show": true
+  },
+  {
+    "title": "다섯번째 AI 시화집 작업, AI 활용은 창작에서 시작합니다.",
+    "date": "2026-11-03",
+    "link": "https://blog.naver.com/bingomijin/224463555487",
+    "targets": [
+      "library"
+    ],
+    "topics": [
+      "creative"
+    ],
+    "show": false
+  },
+  {
+    "title": "[대학생 취업 특강] AI와 자기소개서 쓰기, 내가 성장하는 글로 써요.",
+    "date": "2026-10-12",
+    "link": "https://blog.naver.com/bingomijin/224438124841",
+    "targets": [
+      "univ"
+    ],
+    "topics": [
+      "resume"
+    ],
+    "show": true
+  },
+  {
+    "title": "[프롬프트 북클럽] '호구'를 읽고 미드저니로 나만의 AI 북아트 만들기",
+    "date": "2026-10-06",
+    "link": "https://blog.naver.com/bingomijin/224432437711",
+    "targets": [
+      "youth"
+    ],
+    "topics": [
+      "creative"
+    ],
+    "show": true
+  },
+  {
+    "title": "[강원특별자치도교육청] 유치원 교사를 위한 AI 바이브코딩 연수, 직접 만드는 우리 반 AI 도구",
+    "date": "2026-09-21",
+    "link": "https://blog.naver.com/bingomijin/224417836012",
+    "targets": [
+      "staff"
+    ],
+    "topics": [
+      "vibe"
+    ],
+    "show": true
+  },
+  {
+    "title": "[고양산업진흥원] 생성형 AI 교육, 업무 생산성을 어떻게 높일 수 있을까요?",
+    "date": "2026-09-16",
+    "link": "https://blog.naver.com/bingomijin/224413861897",
+    "targets": [
+      "staff"
+    ],
+    "topics": [
+      "report"
+    ],
+    "show": true
+  },
+  {
+    "title": "[성남폴리텍대학] 제미나이로 만드는 나의 첫 웹사이트, 바이브코딩 기초 익히기",
+    "date": "2026-08-31",
+    "link": "https://blog.naver.com/bingomijin/224395148172",
+    "targets": [
+      "univ"
+    ],
+    "topics": [
+      "vibe"
+    ],
+    "show": true
+  },
+  {
+    "title": "AI로 수익화 할 수 있나요?",
+    "date": "2026-08-27",
+    "link": "https://blog.naver.com/bingomijin/224392362421",
+    "targets": [
+      "etc"
+    ],
+    "topics": [],
+    "show": false
+  },
+  {
+    "title": "챗GPT 노션 플러그인으로 한 시간만에 강의 준비 끝! 이제 AI 없이 못살아요",
+    "date": "2026-08-11",
+    "link": "https://blog.naver.com/bingomijin/224374235169",
+    "targets": [
+      "etc"
+    ],
+    "topics": [],
+    "show": false
+  },
+  {
+    "title": "[고양시청소년재단] 초등 AI 영화 예고편 영상 만들기, 다음에 또 하고 싶어요~",
+    "date": "2026-08-10",
+    "link": "https://blog.naver.com/bingomijin/224372267754",
+    "targets": [
+      "youth"
+    ],
+    "topics": [
+      "creative"
+    ],
+    "show": true
+  },
+  {
+    "title": "무료로 해보는 AI 바이브코딩 - 제미나이, 구글 시트로 완성하기",
+    "date": "2026-07-27",
+    "link": "https://blog.naver.com/bingomijin/224358489779",
+    "targets": [
+      "etc"
+    ],
+    "topics": [
+      "vibe"
+    ],
+    "show": false
+  },
+  {
+    "title": "[수원호매실도서관] AI 동화책 만들기 - 감동을 전하는 것은 작가 몫이에요",
+    "date": "2026-07-14",
+    "link": "https://blog.naver.com/bingomijin/224344329805",
+    "targets": [
+      "library"
+    ],
+    "topics": [
+      "creative"
+    ],
+    "show": true
+  },
+  {
+    "title": "[인천광역시교육청 신트리도서관] AI 시대, 미디어리터러시 교육 사례와 실습 교사 연수",
+    "date": "2026-07-13",
+    "link": "https://blog.naver.com/bingomijin/224344164553",
+    "targets": [
+      "staff",
+      "library"
+    ],
+    "topics": [
+      "media"
+    ],
+    "show": true
+  },
+  {
+    "title": "[부평구평생학습관] AI로 만드는 나만의 굿즈, 슈링클스 제작",
+    "date": "2026-07-07",
+    "link": "https://blog.naver.com/bingomijin/224337373608",
+    "targets": [
+      "library"
+    ],
+    "topics": [
+      "creative"
+    ],
+    "show": true
+  },
+  {
+    "title": "[고양시 청소년재단] 우리가 만드는 AI 숏폼 - AI 미디어콘텐츠 창작 체험 프로그램",
+    "date": "2026-07-06",
+    "link": "https://blog.naver.com/bingomijin/224337303597",
+    "targets": [
+      "youth"
+    ],
+    "topics": [
+      "creative"
+    ],
+    "show": true
+  },
+  {
+    "title": "[주간십챌린지] 사랑하는 이들과 함께한 6월, 잘 살았다~",
+    "date": "2026-06-29",
+    "link": "https://blog.naver.com/bingomijin/224330802126",
+    "targets": [
+      "etc"
+    ],
+    "topics": [],
+    "show": false
+  },
+  {
+    "title": "6/25(목) 정리학교와 함께하는 <자산이 되는 디지털 정리법> 온라인 특강에서 만나요~",
+    "date": "2026-06-23",
+    "link": "https://blog.naver.com/bingomijin/224324064918",
+    "targets": [
+      "etc"
+    ],
+    "topics": [],
+    "show": false
+  },
+  {
+    "title": "[청소년활동진흥원] AI 활용 홍보물 제작 및 AI 바이브코딩 교육, '엄청 신나고 재미있었어요!'",
+    "date": "2026-06-22",
+    "link": "https://blog.naver.com/bingomijin/224323455152",
+    "targets": [
+      "staff"
+    ],
+    "topics": [
+      "vibe"
+    ],
+    "show": true
+  },
+  {
+    "title": "미디어와 AI 리터러시, OECD MAIL(Media and AI Literacy) - AI 활용과 사회적 영향력까지 성찰할 수 있는 역량",
+    "date": "2026-05-08",
+    "link": "https://blog.naver.com/bingomijin/224278063573",
+    "targets": [
+      "staff",
+      "library"
+    ],
+    "topics": [
+      "media"
+    ],
+    "show": true
+  },
+  {
+    "title": "[자본주의 공부] 현금흐름과 실력은 기본값, feat. 주간십챌린지",
+    "date": "2026-04-29",
+    "link": "https://blog.naver.com/bingomijin/224269587411",
+    "targets": [
+      "etc"
+    ],
+    "topics": [],
+    "show": false
+  },
+  {
+    "title": "[AI 홍보 영상 제작] 클링(Kling)과 제미나이로 영상 기획부터 완성까지 4시간 - 구로여성인력개발센터",
+    "date": "2026-04-20",
+    "link": "https://blog.naver.com/bingomijin/224256932024",
+    "targets": [
+      "etc"
+    ],
+    "topics": [
+      "creative"
+    ],
+    "show": true
+  },
+  {
+    "title": "[AI 홍보 영상 제작] 클링(Kling)과 제미나이로 만드는 상업용 광고 영상 - 구로여성인력개발센터",
+    "date": "2026-04-17",
+    "link": "https://blog.naver.com/bingomijin/224255112219",
+    "targets": [
+      "etc"
+    ],
+    "topics": [
+      "creative"
+    ],
+    "show": true
+  },
+  {
+    "title": "인간 vs AI 글 첨삭 대결  - AI는 '뇌'보다는 '혀' 같다",
+    "date": "2026-04-13",
+    "link": "https://blog.naver.com/bingomijin/224248286821",
+    "targets": [
+      "etc"
+    ],
+    "topics": [],
+    "show": false
+  },
+  {
+    "title": "[AI 시화 작가되기] AI와 시를 쓰고 그림을 그립니다 - AI 글쓰기 더 잘하는 방법",
+    "date": "2026-04-10",
+    "link": "https://blog.naver.com/bingomijin/224248154563",
+    "targets": [
+      "library"
+    ],
+    "topics": [
+      "creative"
+    ],
+    "show": true
+  },
+  {
+    "title": "AI 콘텐츠 창작과 저작권의 이해, 지인들과 공유해도 되나요?",
+    "date": "2026-03-30",
+    "link": "https://blog.naver.com/bingomijin/224233389433",
+    "targets": [
+      "etc"
+    ],
+    "topics": [
+      "media"
+    ],
+    "show": false
+  },
+  {
+    "title": "[김포풍무도서관] AI와 나 다운 삶 설계하기, 인공지능 라이프 코칭",
+    "date": "2026-03-09",
+    "link": "https://blog.naver.com/bingomijin/224208975781",
+    "targets": [
+      "library"
+    ],
+    "topics": [],
+    "show": true
+  },
+  {
+    "title": "2026 새로운 시작, AI 온라인 창업 MD 과정 강사 간담회와 첫 강의 출발!",
+    "date": "2026-03-03",
+    "link": "https://blog.naver.com/bingomijin/224200347467",
+    "targets": [
+      "etc"
+    ],
+    "topics": [
+      "creative",
+      "media"
+    ],
+    "show": false
+  },
+  {
+    "title": "[2026 AI 동화책 만들기] 미드저니, 챗GPT 생성형 AI로 작가되기 1기 시작합니다.",
+    "date": "2026-03-01",
+    "link": "https://blog.naver.com/bingomijin/224200310830",
+    "targets": [
+      "library"
+    ],
+    "topics": [
+      "creative"
+    ],
+    "show": true
+  },
+  {
+    "title": "[2월 주간십 리뷰] 남의 말을 듣지 마라! 뼈아픈 삼전,현대차 매도",
+    "date": "2026-02-28",
+    "link": "https://blog.naver.com/bingomijin/224198688859",
+    "targets": [
+      "etc"
+    ],
+    "topics": [],
+    "show": false
+  },
+  {
+    "title": "[AI 영상 제작기] AI를 활용한 제품 홍보 영상 만들기(1), feat. 방수방한 타프원단 오토바이토시",
+    "date": "2026-02-21",
+    "link": "https://blog.naver.com/bingomijin/224190692027",
+    "targets": [
+      "etc"
+    ],
+    "topics": [
+      "creative"
+    ],
+    "show": false
+  },
+  {
+    "title": "[고등 미디어 리터러시 특강] 디지털 시대, 청소년을 위한 비판적 미디어 읽기- 학생들 후기가 감동입니다.",
+    "date": "",
+    "link": "https://blog.naver.com/bingomijin/224116995594",
+    "targets": [
+      "youth"
+    ],
+    "topics": [
+      "media"
+    ],
+    "show": true
+  },
+  {
+    "title": "[강남시니어플라자] 누구나 작가가 되는 시대, 캔바로 완성하는 시니어 AI 동화책 만들기",
+    "date": "",
+    "link": "https://blog.naver.com/bingomijin/224050490146",
+    "targets": [
+      "library"
+    ],
+    "topics": [
+      "creative"
+    ],
+    "show": true
+  },
+  {
+    "title": "[AI와 자기소개서 쓰기] 챗GPT 자소서에서 면접까지, 인사이트 얻는 방법",
+    "date": "",
+    "link": "https://blog.naver.com/bingomijin/224027856755",
+    "targets": [
+      "univ"
+    ],
+    "topics": [
+      "resume"
+    ],
+    "show": true
+  },
+  {
+    "title": "[AI 활용 실무 교육] AI 브랜드 홍보 영상 만들기 - AI 시대, 미디어 리터러시 교육",
+    "date": "",
+    "link": "https://blog.naver.com/bingomijin/223889862327",
+    "targets": [
+      "youth"
+    ],
+    "topics": [
+      "media"
+    ],
+    "show": true
+  },
+  {
+    "title": "[고등 AI 활용 교육] AI 시대, 미디어 리터러시 수업 - 브랜드 영상 기획과 제작",
+    "date": "",
+    "link": "https://blog.naver.com/bingomijin/223855281075",
+    "targets": [
+      "youth"
+    ],
+    "topics": [
+      "media"
+    ],
+    "show": true
+  },
+  {
+    "title": "[수원시청 아동참여위원회] AI 스토리교실을 활용한 아동 권리 동화책 제작 활동",
+    "date": "",
+    "link": "https://blog.naver.com/bingomijin/224021824421",
+    "targets": [
+      "youth"
+    ],
+    "topics": [
+      "creative"
+    ],
+    "show": true
+  }
+]
