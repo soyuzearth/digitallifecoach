@@ -1,0 +1,48 @@
+name: 블로그 새 후기 수집
+
+on:
+  schedule:
+    - cron: '0 22 * * *' # 매일 한국 시간 오전 7시
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: collect-reviews
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+
+      # 승인 대기 중인 요청이 있으면 손으로 고치던 내용을 지키기 위해 아무것도 하지 않는다.
+      - name: 대기 중인 요청 확인
+        id: pending
+        run: echo "count=$(gh pr list --head new-reviews --state open --json number --jq length)" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/setup-node@v4
+        if: steps.pending.outputs.count == '0'
+        with:
+          node-version: 22
+
+      - name: 새 글 수집
+        if: steps.pending.outputs.count == '0'
+        run: node scripts/collect-reviews.mjs
+
+      - name: 확인 요청(PR) 만들기
+        if: steps.pending.outputs.count == '0'
+        run: |
+          git diff --quiet -- data/reviews.json && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git switch -c new-reviews
+          git commit -m '새 블로그 후기 후보 추가' data/reviews.json
+          git push --force origin new-reviews
+          gh pr create --base main --head new-reviews \
+            --title '새 블로그 후기 확인 요청' \
+            --body '`data/reviews.json`에서 새 글의 `show`(true면 공개), `targets`, `topics`를 확인하세요. 고친 뒤 Merge를 누르면 홈페이지에 반영됩니다. 공개하지 않을 글은 지우지 말고 `show`를 false로 두세요.'
