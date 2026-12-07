@@ -23,6 +23,11 @@ const SOURCES = [
   { title: 'Google Cloud, Agents overview', url: 'https://docs.cloud.google.com/gemini-enterprise-agent-platform/agents?hl=en', note: '다단계 조사 에이전트 설명 (기업용 문서)' },
   { title: 'Google Cloud, Use the Gemini Deep Research Agent', url: 'https://docs.cloud.google.com/gemini-enterprise-agent-platform/agents/use-deep-research', note: '조사 에이전트가 쓰는 도구 사례 (기업용 문서)' },
   { title: 'Google Antigravity, How AI agents work', url: 'https://antigravity.google/docs/learn/how-agents-work/', note: '도구, MCP, 하위 에이전트 사례' },
+  { title: 'Google, Gemini Deep Research', url: 'https://gemini.google/overview/deep-research/', note: '조사 계획을 세우고, 검색하고, 부족한 부분을 찾아 다시 검색한 뒤 보고서 작성' },
+  { title: 'OpenAI, Introducing deep research', url: 'https://openai.com/index/introducing-deep-research/', note: '여러 단계로 검색하며 새 정보에 따라 경로를 바꾸는 조사 기능' },
+  { title: 'Claude Code Docs, Overview', url: 'https://code.claude.com/docs/en/overview', note: '파일을 고치고 명령을 실행하며 결과를 확인하는 코딩 에이전트' },
+  { title: 'OpenAI, Introducing Codex', url: 'https://openai.com/index/introducing-codex/', note: '코드 작성·수정·실행을 돕는 코딩 에이전트' },
+  { title: 'Google, NotebookLM is now Gemini Notebook', url: 'https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/', note: 'NotebookLM의 새 이름 (2026년 7월)' },
 ];
 
 function SectionCard({ id }: { id: string }) {
