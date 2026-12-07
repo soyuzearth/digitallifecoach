@@ -2,13 +2,17 @@ import content from '../../data/learn/ai-agent/content.json';
 import glossaryData from '../../data/learn/ai-agent/glossary.json';
 import quizData from '../../data/learn/ai-agent/quiz.json';
 
-export type Section = { id: string; title: string; body: string; example?: string; caution?: string };
+export type Point = { term?: string; desc?: string };
+export type PointList = { title?: string; style: 'terms' | 'steps' | 'chips' | 'bullets'; items: Point[] };
+/** 화면용 구조. 원래 문장(body·example·caution)은 기록용으로 그대로 둔다. */
+export type SectionView = { teaser?: string; summary?: string; flow?: string[]; lists: PointList[]; exampleTitle?: string; exampleFlow?: string[]; examples?: Point[]; cautions?: string[] };
+export type Section = { id: string; title: string; body: string; example?: string; caution?: string; view: SectionView };
 export type Term = { term: string; definition: string; analogy: string; content_id: string; example: string; caution: string; related: string[] };
 export type QuizItem = { question: string; answer: string; explanation: string; options: string[] };
 export type Scenario = { name: string; goal: string; steps: string[] };
 export type Faq = { question: string; answer: string };
 
-export const sections: Section[] = content.sections;
+export const sections: Section[] = content.sections as Section[];
 export const compare = content.compare;
 export const prompts = content.prompts;
 export const glossary: Term[] = glossaryData;

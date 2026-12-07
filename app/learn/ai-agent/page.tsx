@@ -2,10 +2,11 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { SiteFooter } from '../../components/SiteFooter';
 import { SiteHeader } from '../../components/SiteHeader';
-import { compare, faq, glossary, groups, PUBLISHED_IDS, quiz, scenarios, section, sectionAnchor, sections, termAnchor, termsOf, UPDATED_AT } from '../../lib/learn';
+import { compare, faq, glossary, groups, type PointList, PUBLISHED_IDS, quiz, scenarios, section, sectionAnchor, sections, termAnchor, termsOf, UPDATED_AT } from '../../lib/learn';
 import { AgentLoopDiagram, AgentPartsDiagram, ChatbotVsAgent } from './Diagrams';
 import { GlossarySearch } from './GlossarySearch';
 import { LoopSimulator } from './LoopSimulator';
+import { OpenOnHash } from './OpenOnHash';
 import { Quiz } from './Quiz';
 
 const TITLE = 'AI 에이전트의 이해 | AI 배움터';
@@ -30,19 +31,74 @@ const SOURCES = [
   { title: 'Google, NotebookLM is now Gemini Notebook', url: 'https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/', note: 'NotebookLM의 새 이름 (2026년 7월)' },
 ];
 
+function Flow({ steps, label }: { steps: string[]; label: string }) {
+  return (
+    <ol className="learn-flow" aria-label={label}>
+      {steps.map((step) => <li key={step}>{step}</li>)}
+    </ol>
+  );
+}
+
+function Points({ list }: { list: PointList }) {
+  if (list.style === 'chips') {
+    return <ul className="learn-chips">{list.items.map((point) => <li key={point.term}>{point.term}</li>)}</ul>;
+  }
+  if (list.style === 'bullets') {
+    return <ul className="learn-bullets">{list.items.map((point) => <li key={point.desc}>{point.desc}</li>)}</ul>;
+  }
+  const Tag = list.style === 'steps' ? 'ol' : 'ul';
+  return (
+    <Tag className={`learn-points${list.style === 'steps' ? ' learn-points-steps' : ''}`}>
+      {list.items.map((point) => (
+        <li key={point.term ?? point.desc}>
+          {point.term && <strong>{point.term}</strong>}
+          {point.desc && <span>{point.desc}</span>}
+        </li>
+      ))}
+    </Tag>
+  );
+}
+
 function SectionCard({ id }: { id: string }) {
   const item = section(id);
+  const view = item.view;
   const terms = termsOf(id);
+  const teaser = view.teaser
+    ?? view.flow?.slice(0, 5).join(' · ')
+    ?? (view.lists[0]?.items ?? []).map((point) => point.term).filter((term) => term && term !== '참고').slice(0, 5).join(' · ');
   return (
-    <article className="learn-card" id={sectionAnchor(id)}>
-      <h3>{item.title}</h3>
-      <p>{item.body}</p>
-      {item.example && <p className="learn-example"><span>사례</span>{item.example}</p>}
-      {item.caution && <p className="learn-caution"><span>주의</span>{item.caution}</p>}
+    <details className="learn-card" id={sectionAnchor(id)}>
+      <summary>
+        <h3>{item.title}</h3>
+        {teaser && <span className="learn-teaser">{teaser}</span>}
+      </summary>
+      <div className="learn-card-body">
+      {view.summary && <p className="learn-summary">{view.summary}</p>}
+      {view.flow && <Flow steps={view.flow} label={`${item.title} 순서`} />}
+      {view.lists.map((list, index) => (
+        <div key={index} className="learn-block">
+          {list.title && <p className="learn-block-title">{list.title}</p>}
+          <Points list={list} />
+        </div>
+      ))}
+      {(view.examples || view.exampleFlow) && (
+        <div className="learn-example">
+          <span>사례{view.exampleTitle ? ` · ${view.exampleTitle}` : ''}</span>
+          {view.exampleFlow && <Flow steps={view.exampleFlow} label={`${view.exampleTitle ?? '사례'} 흐름`} />}
+          {view.examples && <Points list={{ style: view.examples.some((point) => point.term) ? 'terms' : 'bullets', items: view.examples }} />}
+        </div>
+      )}
+      {view.cautions && (
+        <div className="learn-caution">
+          <span>주의</span>
+          <ul className="learn-bullets">{view.cautions.map((text) => <li key={text}>{text}</li>)}</ul>
+        </div>
+      )}
       {terms.length > 0 && (
         <p className="learn-card-terms">관련 용어 {terms.map((term) => <a key={term.term} className="learn-tag" href={`#${termAnchor(term.term)}`}>{term.term}</a>)}</p>
       )}
-    </article>
+      </div>
+    </details>
   );
 }
 
@@ -51,6 +107,7 @@ export default function AiAgentPage() {
   return (
     <main>
       <SiteHeader />
+      <OpenOnHash />
       <div className="section learn">
         <nav className="learn-breadcrumb" aria-label="현재 위치"><Link href="/learn">AI 배움터</Link> <span aria-hidden="true">/</span> AI 에이전트</nav>
         <header className="learn-hero">
