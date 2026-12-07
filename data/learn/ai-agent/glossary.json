@@ -1,0 +1,599 @@
+[
+  {
+    "term": "LLM",
+    "definition": "언어 이해와 추론 모델",
+    "analogy": "두뇌",
+    "content_id": "AG-004",
+    "example": "GPT, Gemini, Claude는 모델 계열 이름이면서 서비스 브랜드로도 쓰입니다. 모델 성능 비교와 서비스의 실행 능력 비교는 별개입니다.",
+    "caution": "추론 능력이 높거나 멀티모달이라고 자동으로 에이전트가 되는 것은 아닙니다.",
+    "related": [
+      "Reasoning model",
+      "Multimodal"
+    ]
+  },
+  {
+    "term": "Reasoning model",
+    "definition": "복잡한 추론에 특화된 모델",
+    "analogy": "문제 해결 전문가",
+    "content_id": "AG-004",
+    "example": "GPT, Gemini, Claude는 모델 계열 이름이면서 서비스 브랜드로도 쓰입니다. 모델 성능 비교와 서비스의 실행 능력 비교는 별개입니다.",
+    "caution": "추론 능력이 높거나 멀티모달이라고 자동으로 에이전트가 되는 것은 아닙니다.",
+    "related": [
+      "LLM",
+      "Multimodal"
+    ]
+  },
+  {
+    "term": "Multimodal",
+    "definition": "여러 형태의 입력을 처리",
+    "analogy": "여러 감각",
+    "content_id": "AG-004",
+    "example": "GPT, Gemini, Claude는 모델 계열 이름이면서 서비스 브랜드로도 쓰입니다. 모델 성능 비교와 서비스의 실행 능력 비교는 별개입니다.",
+    "caution": "추론 능력이 높거나 멀티모달이라고 자동으로 에이전트가 되는 것은 아닙니다.",
+    "related": [
+      "LLM",
+      "Reasoning model"
+    ]
+  },
+  {
+    "term": "Prompt",
+    "definition": "현재 요청",
+    "analogy": "업무 지시",
+    "content_id": "AG-005",
+    "example": "강의계획서 작성 스킬에는 교육 대상, 목표, 시간 배분, 실습 비중, 문서 형식을 지정합니다. 모델 비교 스킬에는 비교 항목(성능·토큰 비용·처리 속도), 공식 출처와 확인 날짜 표기, 표 형식 등을 지정합니다.",
+    "caution": "스킬은 에이전트가 활용할 수 있는 능력이지 그 자체로 에이전트는 아닙니다.",
+    "related": [
+      "System Prompt",
+      "Meta Prompt",
+      "Skills",
+      "Slash Command"
+    ]
+  },
+  {
+    "term": "System Prompt",
+    "definition": "시스템 수준 지침",
+    "analogy": "업무 규칙",
+    "content_id": "AG-005",
+    "example": "강의계획서 작성 스킬에는 교육 대상, 목표, 시간 배분, 실습 비중, 문서 형식을 지정합니다. 모델 비교 스킬에는 비교 항목(성능·토큰 비용·처리 속도), 공식 출처와 확인 날짜 표기, 표 형식 등을 지정합니다.",
+    "caution": "스킬은 에이전트가 활용할 수 있는 능력이지 그 자체로 에이전트는 아닙니다.",
+    "related": [
+      "Prompt",
+      "Meta Prompt",
+      "Skills",
+      "Slash Command"
+    ]
+  },
+  {
+    "term": "Meta Prompt",
+    "definition": "프롬프트를 설계하는 요청",
+    "analogy": "지시서 작성법",
+    "content_id": "AG-005",
+    "example": "강의계획서 작성 스킬에는 교육 대상, 목표, 시간 배분, 실습 비중, 문서 형식을 지정합니다. 모델 비교 스킬에는 비교 항목(성능·토큰 비용·처리 속도), 공식 출처와 확인 날짜 표기, 표 형식 등을 지정합니다.",
+    "caution": "스킬은 에이전트가 활용할 수 있는 능력이지 그 자체로 에이전트는 아닙니다.",
+    "related": [
+      "Prompt",
+      "System Prompt",
+      "Skills",
+      "Slash Command"
+    ]
+  },
+  {
+    "term": "Skills",
+    "definition": "재사용 작업 방법",
+    "analogy": "업무 매뉴얼",
+    "content_id": "AG-005",
+    "example": "강의계획서 작성 스킬에는 교육 대상, 목표, 시간 배분, 실습 비중, 문서 형식을 지정합니다. 모델 비교 스킬에는 비교 항목(성능·토큰 비용·처리 속도), 공식 출처와 확인 날짜 표기, 표 형식 등을 지정합니다.",
+    "caution": "스킬은 에이전트가 활용할 수 있는 능력이지 그 자체로 에이전트는 아닙니다.",
+    "related": [
+      "Prompt",
+      "System Prompt",
+      "Meta Prompt",
+      "Slash Command"
+    ]
+  },
+  {
+    "term": "Slash Command",
+    "definition": "빠른 명령 호출",
+    "analogy": "단축키",
+    "content_id": "AG-005",
+    "example": "강의계획서 작성 스킬에는 교육 대상, 목표, 시간 배분, 실습 비중, 문서 형식을 지정합니다. 모델 비교 스킬에는 비교 항목(성능·토큰 비용·처리 속도), 공식 출처와 확인 날짜 표기, 표 형식 등을 지정합니다.",
+    "caution": "스킬은 에이전트가 활용할 수 있는 능력이지 그 자체로 에이전트는 아닙니다.",
+    "related": [
+      "Prompt",
+      "System Prompt",
+      "Meta Prompt",
+      "Skills"
+    ]
+  },
+  {
+    "term": "Context",
+    "definition": "현재 작업 정보",
+    "analogy": "업무 상황",
+    "content_id": "AG-006",
+    "example": "‘AI 모델 비교’ 프로젝트에 비교 기준과 지난 조사 결과를 모으고, 비교표 작성 스킬로 같은 형식을 재사용하며, 기억 기능으로 선호하는 보고 방식을 유지할 수 있습니다.",
+    "caution": "프로젝트에 파일을 넣었다고 모든 파일이 매번 읽히거나 모든 대화가 자동으로 공유되는 것은 아닙니다. 제품별 정책을 확인합니다.",
+    "related": [
+      "Projects",
+      "Memory"
+    ]
+  },
+  {
+    "term": "Projects",
+    "definition": "자료와 지침의 작업 공간",
+    "analogy": "작업실",
+    "content_id": "AG-006",
+    "example": "‘AI 모델 비교’ 프로젝트에 비교 기준과 지난 조사 결과를 모으고, 비교표 작성 스킬로 같은 형식을 재사용하며, 기억 기능으로 선호하는 보고 방식을 유지할 수 있습니다.",
+    "caution": "프로젝트에 파일을 넣었다고 모든 파일이 매번 읽히거나 모든 대화가 자동으로 공유되는 것은 아닙니다. 제품별 정책을 확인합니다.",
+    "related": [
+      "Context",
+      "Memory"
+    ]
+  },
+  {
+    "term": "Memory",
+    "definition": "이후 활용할 정보 유지",
+    "analogy": "기억",
+    "content_id": "AG-006",
+    "example": "‘AI 모델 비교’ 프로젝트에 비교 기준과 지난 조사 결과를 모으고, 비교표 작성 스킬로 같은 형식을 재사용하며, 기억 기능으로 선호하는 보고 방식을 유지할 수 있습니다.",
+    "caution": "프로젝트에 파일을 넣었다고 모든 파일이 매번 읽히거나 모든 대화가 자동으로 공유되는 것은 아닙니다. 제품별 정책을 확인합니다.",
+    "related": [
+      "Context",
+      "Projects"
+    ]
+  },
+  {
+    "term": "Knowledge Base",
+    "definition": "참고 지식 저장소",
+    "analogy": "자료실",
+    "content_id": "AG-007",
+    "example": "AI 모델 정보 위키(모델별 성능·가격·업데이트 기록)를 만들고 질문과 관련된 문서를 검색해 근거를 제시하는 지식 비서를 구성합니다. NotebookLM은 제공 자료 기반 학습의 사례입니다.",
+    "caution": "검색된 자료가 틀리거나 오래되면 답변도 틀릴 수 있습니다. 출처와 원문을 확인합니다.",
+    "related": [
+      "RAG",
+      "LLM Wiki"
+    ]
+  },
+  {
+    "term": "RAG",
+    "definition": "관련 자료 검색 후 모델에 제공",
+    "analogy": "자료 찾아 참고",
+    "content_id": "AG-007",
+    "example": "AI 모델 정보 위키(모델별 성능·가격·업데이트 기록)를 만들고 질문과 관련된 문서를 검색해 근거를 제시하는 지식 비서를 구성합니다. NotebookLM은 제공 자료 기반 학습의 사례입니다.",
+    "caution": "검색된 자료가 틀리거나 오래되면 답변도 틀릴 수 있습니다. 출처와 원문을 확인합니다.",
+    "related": [
+      "Knowledge Base",
+      "LLM Wiki"
+    ]
+  },
+  {
+    "term": "LLM Wiki",
+    "definition": "구조화된 지식 관리 접근",
+    "analogy": "업무 위키",
+    "content_id": "AG-007",
+    "example": "AI 모델 정보 위키(모델별 성능·가격·업데이트 기록)를 만들고 질문과 관련된 문서를 검색해 근거를 제시하는 지식 비서를 구성합니다. NotebookLM은 제공 자료 기반 학습의 사례입니다.",
+    "caution": "검색된 자료가 틀리거나 오래되면 답변도 틀릴 수 있습니다. 출처와 원문을 확인합니다.",
+    "related": [
+      "Knowledge Base",
+      "RAG"
+    ]
+  },
+  {
+    "term": "Tools",
+    "definition": "실행 기능",
+    "analogy": "업무 도구",
+    "content_id": "AG-008",
+    "example": "AI → MCP Client → MCP Server → 서비스 API → Notion/DB 등. MCP 서버는 API를 감쌀 수 있지만 반드시 API를 사용하는 것은 아닙니다. Context7은 라이브러리 문서 검색의 예시입니다.",
+    "caution": "MCP는 API를 대체하지 않으며 계정 연결이 곧 MCP 사용을 의미하지 않습니다. 연결 범위와 실제 접근 권한도 별개입니다.",
+    "related": [
+      "Function Calling",
+      "API",
+      "MCP",
+      "Host",
+      "Client",
+      "Server",
+      "Resource",
+      "Plugin",
+      "Connector"
+    ]
+  },
+  {
+    "term": "Function Calling",
+    "definition": "구조화된 함수 호출 요청",
+    "analogy": "작업 요청서",
+    "content_id": "AG-008",
+    "example": "AI → MCP Client → MCP Server → 서비스 API → Notion/DB 등. MCP 서버는 API를 감쌀 수 있지만 반드시 API를 사용하는 것은 아닙니다. Context7은 라이브러리 문서 검색의 예시입니다.",
+    "caution": "MCP는 API를 대체하지 않으며 계정 연결이 곧 MCP 사용을 의미하지 않습니다. 연결 범위와 실제 접근 권한도 별개입니다.",
+    "related": [
+      "Tools",
+      "API",
+      "MCP",
+      "Host",
+      "Client",
+      "Server",
+      "Resource",
+      "Plugin",
+      "Connector"
+    ]
+  },
+  {
+    "term": "API",
+    "definition": "프로그램 간 인터페이스",
+    "analogy": "서비스 창구",
+    "content_id": "AG-008",
+    "example": "AI → MCP Client → MCP Server → 서비스 API → Notion/DB 등. MCP 서버는 API를 감쌀 수 있지만 반드시 API를 사용하는 것은 아닙니다. Context7은 라이브러리 문서 검색의 예시입니다.",
+    "caution": "MCP는 API를 대체하지 않으며 계정 연결이 곧 MCP 사용을 의미하지 않습니다. 연결 범위와 실제 접근 권한도 별개입니다.",
+    "related": [
+      "Tools",
+      "Function Calling",
+      "MCP",
+      "Host",
+      "Client",
+      "Server",
+      "Resource",
+      "Plugin",
+      "Connector"
+    ]
+  },
+  {
+    "term": "MCP",
+    "definition": "AI와 도구 연결 표준",
+    "analogy": "공통 연결 규격",
+    "content_id": "AG-008",
+    "example": "AI → MCP Client → MCP Server → 서비스 API → Notion/DB 등. MCP 서버는 API를 감쌀 수 있지만 반드시 API를 사용하는 것은 아닙니다. Context7은 라이브러리 문서 검색의 예시입니다.",
+    "caution": "MCP는 API를 대체하지 않으며 계정 연결이 곧 MCP 사용을 의미하지 않습니다. 연결 범위와 실제 접근 권한도 별개입니다.",
+    "related": [
+      "Tools",
+      "Function Calling",
+      "API",
+      "Host",
+      "Client",
+      "Server",
+      "Resource",
+      "Plugin",
+      "Connector"
+    ]
+  },
+  {
+    "term": "Host",
+    "definition": "MCP 연결을 사용하는 AI 앱",
+    "analogy": "업무 시스템",
+    "content_id": "AG-008",
+    "example": "AI → MCP Client → MCP Server → 서비스 API → Notion/DB 등. MCP 서버는 API를 감쌀 수 있지만 반드시 API를 사용하는 것은 아닙니다. Context7은 라이브러리 문서 검색의 예시입니다.",
+    "caution": "MCP는 API를 대체하지 않으며 계정 연결이 곧 MCP 사용을 의미하지 않습니다. 연결 범위와 실제 접근 권한도 별개입니다.",
+    "related": [
+      "Tools",
+      "Function Calling",
+      "API",
+      "MCP",
+      "Client",
+      "Server",
+      "Resource",
+      "Plugin",
+      "Connector"
+    ]
+  },
+  {
+    "term": "Client",
+    "definition": "MCP 연결 관리",
+    "analogy": "연결 담당",
+    "content_id": "AG-008",
+    "example": "AI → MCP Client → MCP Server → 서비스 API → Notion/DB 등. MCP 서버는 API를 감쌀 수 있지만 반드시 API를 사용하는 것은 아닙니다. Context7은 라이브러리 문서 검색의 예시입니다.",
+    "caution": "MCP는 API를 대체하지 않으며 계정 연결이 곧 MCP 사용을 의미하지 않습니다. 연결 범위와 실제 접근 권한도 별개입니다.",
+    "related": [
+      "Tools",
+      "Function Calling",
+      "API",
+      "MCP",
+      "Host",
+      "Server",
+      "Resource",
+      "Plugin",
+      "Connector"
+    ]
+  },
+  {
+    "term": "Server",
+    "definition": "도구와 리소스 제공",
+    "analogy": "서비스 담당",
+    "content_id": "AG-008",
+    "example": "AI → MCP Client → MCP Server → 서비스 API → Notion/DB 등. MCP 서버는 API를 감쌀 수 있지만 반드시 API를 사용하는 것은 아닙니다. Context7은 라이브러리 문서 검색의 예시입니다.",
+    "caution": "MCP는 API를 대체하지 않으며 계정 연결이 곧 MCP 사용을 의미하지 않습니다. 연결 범위와 실제 접근 권한도 별개입니다.",
+    "related": [
+      "Tools",
+      "Function Calling",
+      "API",
+      "MCP",
+      "Host",
+      "Client",
+      "Resource",
+      "Plugin",
+      "Connector"
+    ]
+  },
+  {
+    "term": "Resource",
+    "definition": "참조할 데이터",
+    "analogy": "자료",
+    "content_id": "AG-008",
+    "example": "AI → MCP Client → MCP Server → 서비스 API → Notion/DB 등. MCP 서버는 API를 감쌀 수 있지만 반드시 API를 사용하는 것은 아닙니다. Context7은 라이브러리 문서 검색의 예시입니다.",
+    "caution": "MCP는 API를 대체하지 않으며 계정 연결이 곧 MCP 사용을 의미하지 않습니다. 연결 범위와 실제 접근 권한도 별개입니다.",
+    "related": [
+      "Tools",
+      "Function Calling",
+      "API",
+      "MCP",
+      "Host",
+      "Client",
+      "Server",
+      "Plugin",
+      "Connector"
+    ]
+  },
+  {
+    "term": "Plugin",
+    "definition": "제품별 기능 확장",
+    "analogy": "추가 기능",
+    "content_id": "AG-008",
+    "example": "AI → MCP Client → MCP Server → 서비스 API → Notion/DB 등. MCP 서버는 API를 감쌀 수 있지만 반드시 API를 사용하는 것은 아닙니다. Context7은 라이브러리 문서 검색의 예시입니다.",
+    "caution": "MCP는 API를 대체하지 않으며 계정 연결이 곧 MCP 사용을 의미하지 않습니다. 연결 범위와 실제 접근 권한도 별개입니다.",
+    "related": [
+      "Tools",
+      "Function Calling",
+      "API",
+      "MCP",
+      "Host",
+      "Client",
+      "Server",
+      "Resource",
+      "Connector"
+    ]
+  },
+  {
+    "term": "Connector",
+    "definition": "서비스 연결 기능",
+    "analogy": "계정 연결",
+    "content_id": "AG-008",
+    "example": "AI → MCP Client → MCP Server → 서비스 API → Notion/DB 등. MCP 서버는 API를 감쌀 수 있지만 반드시 API를 사용하는 것은 아닙니다. Context7은 라이브러리 문서 검색의 예시입니다.",
+    "caution": "MCP는 API를 대체하지 않으며 계정 연결이 곧 MCP 사용을 의미하지 않습니다. 연결 범위와 실제 접근 권한도 별개입니다.",
+    "related": [
+      "Tools",
+      "Function Calling",
+      "API",
+      "MCP",
+      "Host",
+      "Client",
+      "Server",
+      "Resource",
+      "Plugin"
+    ]
+  },
+  {
+    "term": "Browser Use",
+    "definition": "브라우저 탐색 및 조작",
+    "analogy": "웹 사용",
+    "content_id": "AG-009",
+    "example": "AI 회사 웹사이트에서 모델 가격표를 찾아 비교하는 Browser Use, 파일 탐색기와 스프레드시트를 조작하는 Computer Use, 명령어로 테스트를 실행하는 CLI를 비교합니다.",
+    "caution": "Browser Use를 Computer Use의 웹 전용 버전으로 설명할 수 있지만 공식적인 상하위 분류는 아닙니다. API/MCP는 구조적 연결, UI 조작은 실행 방식이며 서로 결합할 수 있습니다.",
+    "related": [
+      "Computer Use",
+      "CLI",
+      "Terminal"
+    ]
+  },
+  {
+    "term": "Computer Use",
+    "definition": "화면과 입력을 통한 조작",
+    "analogy": "PC 사용",
+    "content_id": "AG-009",
+    "example": "AI 회사 웹사이트에서 모델 가격표를 찾아 비교하는 Browser Use, 파일 탐색기와 스프레드시트를 조작하는 Computer Use, 명령어로 테스트를 실행하는 CLI를 비교합니다.",
+    "caution": "Browser Use를 Computer Use의 웹 전용 버전으로 설명할 수 있지만 공식적인 상하위 분류는 아닙니다. API/MCP는 구조적 연결, UI 조작은 실행 방식이며 서로 결합할 수 있습니다.",
+    "related": [
+      "Browser Use",
+      "CLI",
+      "Terminal"
+    ]
+  },
+  {
+    "term": "CLI",
+    "definition": "명령줄 인터페이스",
+    "analogy": "명령 입력",
+    "content_id": "AG-009",
+    "example": "AI 회사 웹사이트에서 모델 가격표를 찾아 비교하는 Browser Use, 파일 탐색기와 스프레드시트를 조작하는 Computer Use, 명령어로 테스트를 실행하는 CLI를 비교합니다.",
+    "caution": "Browser Use를 Computer Use의 웹 전용 버전으로 설명할 수 있지만 공식적인 상하위 분류는 아닙니다. API/MCP는 구조적 연결, UI 조작은 실행 방식이며 서로 결합할 수 있습니다.",
+    "related": [
+      "Browser Use",
+      "Computer Use",
+      "Terminal"
+    ]
+  },
+  {
+    "term": "Terminal",
+    "definition": "명령줄 상호작용 환경",
+    "analogy": "명령 창",
+    "content_id": "AG-009",
+    "example": "AI 회사 웹사이트에서 모델 가격표를 찾아 비교하는 Browser Use, 파일 탐색기와 스프레드시트를 조작하는 Computer Use, 명령어로 테스트를 실행하는 CLI를 비교합니다.",
+    "caution": "Browser Use를 Computer Use의 웹 전용 버전으로 설명할 수 있지만 공식적인 상하위 분류는 아닙니다. API/MCP는 구조적 연결, UI 조작은 실행 방식이며 서로 결합할 수 있습니다.",
+    "related": [
+      "Browser Use",
+      "Computer Use",
+      "CLI"
+    ]
+  },
+  {
+    "term": "Workflow",
+    "definition": "작업 흐름",
+    "analogy": "업무 절차",
+    "content_id": "AG-010",
+    "example": "강의 문의 → 유형 분류 → Sheets 기록 → Calendar 일정 → Drive 폴더 → 답장 초안 → 전날 안내 → 만족도 요약. 고정 절차와 AI가 경로를 선택하는 부분을 구분합니다.",
+    "caution": "자동화와 에이전트는 배타적이지 않습니다. 예약 작업 자체는 자율성을 보장하지 않습니다.",
+    "related": [
+      "Automation",
+      "Trigger"
+    ]
+  },
+  {
+    "term": "Automation",
+    "definition": "조건에 따른 실행",
+    "analogy": "자동 실행",
+    "content_id": "AG-010",
+    "example": "강의 문의 → 유형 분류 → Sheets 기록 → Calendar 일정 → Drive 폴더 → 답장 초안 → 전날 안내 → 만족도 요약. 고정 절차와 AI가 경로를 선택하는 부분을 구분합니다.",
+    "caution": "자동화와 에이전트는 배타적이지 않습니다. 예약 작업 자체는 자율성을 보장하지 않습니다.",
+    "related": [
+      "Workflow",
+      "Trigger"
+    ]
+  },
+  {
+    "term": "Trigger",
+    "definition": "실행 시작 조건",
+    "analogy": "시작 신호",
+    "content_id": "AG-010",
+    "example": "강의 문의 → 유형 분류 → Sheets 기록 → Calendar 일정 → Drive 폴더 → 답장 초안 → 전날 안내 → 만족도 요약. 고정 절차와 AI가 경로를 선택하는 부분을 구분합니다.",
+    "caution": "자동화와 에이전트는 배타적이지 않습니다. 예약 작업 자체는 자율성을 보장하지 않습니다.",
+    "related": [
+      "Workflow",
+      "Automation"
+    ]
+  },
+  {
+    "term": "Agent",
+    "definition": "목표 기반 판단과 실행 시스템",
+    "analogy": "위임받은 직원",
+    "content_id": "AG-001",
+    "example": "직원에게 업무 목표를 맡기면 직원이 필요한 자료를 찾고 결과를 확인합니다. AI도 허용된 도구와 권한 안에서 비슷한 방식으로 작업할 수 있습니다.",
+    "caution": "자율성이 높다고 항상 좋은 것은 아닙니다. 단순 작업은 챗봇이나 고정 절차가 더 효율적일 수 있습니다.",
+    "related": [
+      "Agentic AI"
+    ]
+  },
+  {
+    "term": "Agentic AI",
+    "definition": "에이전트적 특성을 가진 AI",
+    "analogy": "자율적 업무 수행",
+    "content_id": "AG-001",
+    "example": "직원에게 업무 목표를 맡기면 직원이 필요한 자료를 찾고 결과를 확인합니다. AI도 허용된 도구와 권한 안에서 비슷한 방식으로 작업할 수 있습니다.",
+    "caution": "자율성이 높다고 항상 좋은 것은 아닙니다. 단순 작업은 챗봇이나 고정 절차가 더 효율적일 수 있습니다.",
+    "related": [
+      "Agent"
+    ]
+  },
+  {
+    "term": "Agent Loop",
+    "definition": "피드백에 따른 실행 반복",
+    "analogy": "실행과 점검",
+    "content_id": "AG-003",
+    "example": "Deep Research는 조사 계획을 세우고 자료를 검색하며 부족한 정보가 있으면 추가 조사합니다. Claude Code는 파일을 수정하고 테스트 결과에 따라 오류를 해결할 수 있습니다. 두 사례 모두 전문 목적 에이전트이지만 도구와 결과물이 다릅니다.",
+    "caution": "반복 자체는 충분조건이 아닙니다. 고정된 반복문도 존재합니다. 검색만 하는 작업도 동적으로 조사 경로를 결정하면 에이전트적일 수 있습니다.",
+    "related": []
+  },
+  {
+    "term": "Harness",
+    "definition": "실행과 통제 환경",
+    "analogy": "업무 운영 체계",
+    "content_id": "AG-011",
+    "example": "AI 동향 보고서: 메인 담당자가 자료 수집, 데이터 분석, 보고서 작성 역할을 배정하고 검토 결과를 종합합니다. 순차 또는 병렬 실행이 가능합니다.",
+    "caution": "여러 에이전트가 항상 더 정확하거나 빠른 것은 아닙니다. 조율 비용과 오류 전파가 증가할 수 있습니다.",
+    "related": [
+      "Orchestration",
+      "Subagent",
+      "Multi-Agent"
+    ]
+  },
+  {
+    "term": "Orchestration",
+    "definition": "작업과 협업 조율",
+    "analogy": "업무 관리자",
+    "content_id": "AG-011",
+    "example": "AI 동향 보고서: 메인 담당자가 자료 수집, 데이터 분석, 보고서 작성 역할을 배정하고 검토 결과를 종합합니다. 순차 또는 병렬 실행이 가능합니다.",
+    "caution": "여러 에이전트가 항상 더 정확하거나 빠른 것은 아닙니다. 조율 비용과 오류 전파가 증가할 수 있습니다.",
+    "related": [
+      "Harness",
+      "Subagent",
+      "Multi-Agent"
+    ]
+  },
+  {
+    "term": "Subagent",
+    "definition": "위임된 하위 작업 담당",
+    "analogy": "전문 담당자",
+    "content_id": "AG-011",
+    "example": "AI 동향 보고서: 메인 담당자가 자료 수집, 데이터 분석, 보고서 작성 역할을 배정하고 검토 결과를 종합합니다. 순차 또는 병렬 실행이 가능합니다.",
+    "caution": "여러 에이전트가 항상 더 정확하거나 빠른 것은 아닙니다. 조율 비용과 오류 전파가 증가할 수 있습니다.",
+    "related": [
+      "Harness",
+      "Orchestration",
+      "Multi-Agent"
+    ]
+  },
+  {
+    "term": "Multi-Agent",
+    "definition": "여러 에이전트 협업",
+    "analogy": "전문가 팀",
+    "content_id": "AG-011",
+    "example": "AI 동향 보고서: 메인 담당자가 자료 수집, 데이터 분석, 보고서 작성 역할을 배정하고 검토 결과를 종합합니다. 순차 또는 병렬 실행이 가능합니다.",
+    "caution": "여러 에이전트가 항상 더 정확하거나 빠른 것은 아닙니다. 조율 비용과 오류 전파가 증가할 수 있습니다.",
+    "related": [
+      "Harness",
+      "Orchestration",
+      "Subagent"
+    ]
+  },
+  {
+    "term": "Prompt Engineering",
+    "definition": "요청 설계",
+    "analogy": "지시서 설계",
+    "content_id": "AG-012",
+    "example": "웹사이트 개발에서 PRD로 목표를 제공하고 콘텐츠 명세를 필요한 시점에 읽게 하며 테스트와 검수 기준을 실행 환경에 설정합니다.",
+    "caution": "좋은 프롬프트만으로 모든 실행 오류를 막을 수 없습니다. 검증과 제한이 필요합니다.",
+    "related": [
+      "Context Engineering",
+      "Harness Engineering"
+    ]
+  },
+  {
+    "term": "Context Engineering",
+    "definition": "정보 공급 설계",
+    "analogy": "업무 자료 준비",
+    "content_id": "AG-012",
+    "example": "웹사이트 개발에서 PRD로 목표를 제공하고 콘텐츠 명세를 필요한 시점에 읽게 하며 테스트와 검수 기준을 실행 환경에 설정합니다.",
+    "caution": "좋은 프롬프트만으로 모든 실행 오류를 막을 수 없습니다. 검증과 제한이 필요합니다.",
+    "related": [
+      "Prompt Engineering",
+      "Harness Engineering"
+    ]
+  },
+  {
+    "term": "Harness Engineering",
+    "definition": "실행과 검증 환경 설계",
+    "analogy": "운영 체계 설계",
+    "content_id": "AG-012",
+    "example": "웹사이트 개발에서 PRD로 목표를 제공하고 콘텐츠 명세를 필요한 시점에 읽게 하며 테스트와 검수 기준을 실행 환경에 설정합니다.",
+    "caution": "좋은 프롬프트만으로 모든 실행 오류를 막을 수 없습니다. 검증과 제한이 필요합니다.",
+    "related": [
+      "Prompt Engineering",
+      "Context Engineering"
+    ]
+  },
+  {
+    "term": "Guardrails",
+    "definition": "허용 행동과 제한",
+    "analogy": "안전 규정",
+    "content_id": "AG-015",
+    "example": "읽기 전용 권한으로 시작하고 이메일 발송·결제·파일 삭제 전 승인, 최대 실행 횟수 및 비용 설정, 로그와 결과 검토를 적용합니다.",
+    "caution": "AI가 완료했다고 말해도 실제 성공 여부를 확인합니다. 외부 문서의 지시를 사용자 승인으로 취급하지 않습니다.",
+    "related": [
+      "Human-in-the-loop"
+    ]
+  },
+  {
+    "term": "Human-in-the-loop",
+    "definition": "사람의 검토와 승인",
+    "analogy": "책임자 확인",
+    "content_id": "AG-015",
+    "example": "읽기 전용 권한으로 시작하고 이메일 발송·결제·파일 삭제 전 승인, 최대 실행 횟수 및 비용 설정, 로그와 결과 검토를 적용합니다.",
+    "caution": "AI가 완료했다고 말해도 실제 성공 여부를 확인합니다. 외부 문서의 지시를 사용자 승인으로 취급하지 않습니다.",
+    "related": [
+      "Guardrails"
+    ]
+  }
+]

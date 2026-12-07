@@ -10,7 +10,7 @@ export function SiteHeader() {
   return (
     <header className="site-header">
       <Brand />
-      <nav aria-label="주요 메뉴"><Link href="/#programs">프로그램</Link><Link href="/#cases">교육 사례</Link><Link href="/reviews" className="nav-keep">강의 후기</Link><Link href="/#about">강사 소개</Link><Link href="/#contact" className="nav-cta">강의 문의</Link></nav>
+      <nav aria-label="주요 메뉴"><Link href="/#programs">프로그램</Link><Link href="/#cases">교육 사례</Link><Link href="/reviews" className="nav-keep">강의 후기</Link><Link href="/learn" className="nav-keep">AI 배움터</Link><Link href="/#about">강사 소개</Link><Link href="/#contact" className="nav-cta">강의 문의</Link></nav>
     </header>
   );
 }
