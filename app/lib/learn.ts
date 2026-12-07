@@ -50,4 +50,4 @@ export function sectionAnchor(id: string) {
   return id.toLowerCase();
 }
 
-export const SITE_URL = 'https://www.digitallifecoach.kr';
+export { SITE_URL } from './site';

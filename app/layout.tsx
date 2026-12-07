@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { Geist, Geist_Mono } from 'next/font/google';
 import './globals.css';
+import { JsonLd, SITE_URL, siteGraph } from './lib/site';
 
 const geistSans = Geist({
   variable: '--font-geist-sans',
@@ -13,13 +14,14 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://digitallifecoach.kr'),
+  metadataBase: new URL(SITE_URL),
+  alternates: { canonical: '/' },
   title: '김미진 | AI·디지털 교육 전문가',
   description: '공공기관·교육기관 맞춤형 AI 활용, 콘텐츠 제작, 디지털 미디어 리터러시 교육',
   openGraph: {
     title: '김미진 | AI·디지털 교육 전문가',
     description: 'AI 경험을 설계합니다. 기술을 이해로, 배움을 현장의 실행과 결과로 연결합니다.',
-    url: 'https://digitallifecoach.kr',
+    url: SITE_URL,
     siteName: '디지털라이프코칭센터',
     locale: 'ko_KR',
     type: 'website',
@@ -43,6 +45,7 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
+        <JsonLd data={siteGraph} />
         {children}
       </body>
     </html>

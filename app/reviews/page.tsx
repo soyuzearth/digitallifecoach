@@ -8,6 +8,8 @@ import { audiences, coursePosts, programs, reviews, reviewsHref, targetLabels } 
 export const metadata: Metadata = {
   title: '강의 후기 | 김미진 AI·디지털 교육',
   description: '교육 대상과 주제별로 AI 강의 후기를 찾아보고 교육을 문의하세요.',
+  alternates: { canonical: '/reviews' },
+  openGraph: { title: '강의 후기 | 김미진 AI·디지털 교육', description: '교육 대상과 주제별로 AI 강의 후기를 찾아보고 교육을 문의하세요.', url: '/reviews', siteName: '디지털라이프코칭센터', locale: 'ko_KR', type: 'website', images: [{ url: '/og.png', width: 1200, height: 630, alt: '김미진 AI·디지털 교육 강의 후기' }] },
 };
 
 type SearchParams = Promise<{ [key: string]: string | string[] | undefined }>;
