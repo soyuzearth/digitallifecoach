@@ -1,5 +1,6 @@
 import type { MetadataRoute } from 'next';
-import { SITE_URL, UPDATED_AT } from './lib/learn';
+import { UPDATED_AT } from './lib/learn';
+import { SITE_URL } from './lib/site';
 
 // 검색엔진에 알려 줄 페이지 목록. 새 페이지를 만들면 여기에 더한다.
 export default function sitemap(): MetadataRoute.Sitemap {

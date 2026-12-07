@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { SiteFooter } from '../../components/SiteFooter';
 import { SiteHeader } from '../../components/SiteHeader';
 import { compare, faq, glossary, groups, type PointList, PUBLISHED_IDS, quiz, scenarios, section, sectionAnchor, sections, termAnchor, termsOf, UPDATED_AT } from '../../lib/learn';
+import { JsonLd, ORG_ID, SITE_URL } from '../../lib/site';
 import { AgentLoopDiagram, AgentPartsDiagram, ChatbotVsAgent } from './Diagrams';
 import { GlossarySearch } from './GlossarySearch';
 import { LoopSimulator } from './LoopSimulator';
@@ -15,6 +16,7 @@ const DESCRIPTION = '질문에 답하는 AI에서 목표를 수행하는 AI로. 
 export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
+  alternates: { canonical: '/learn/ai-agent' },
   openGraph: { title: TITLE, description: DESCRIPTION, url: '/learn/ai-agent', siteName: '디지털라이프코칭센터', locale: 'ko_KR', type: 'article', images: [{ url: '/og.png', width: 1200, height: 630, alt: 'AI 에이전트의 이해' }] },
 };
 
@@ -30,6 +32,51 @@ const SOURCES = [
   { title: 'OpenAI, Introducing Codex', url: 'https://openai.com/index/introducing-codex/', note: '코드 작성·수정·실행을 돕는 코딩 에이전트' },
   { title: 'Google, NotebookLM is now Gemini Notebook', url: 'https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/', note: 'NotebookLM의 새 이름 (2026년 7월)' },
 ];
+
+const PAGE_URL = `${SITE_URL}/learn/ai-agent`;
+
+// 검색엔진과 AI가 읽는 이 글의 소개서: 위치, 글 정보, 자주 묻는 질문, 용어 사전
+const pageGraph = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: '홈', item: `${SITE_URL}/` },
+        { '@type': 'ListItem', position: 2, name: 'AI 배움터', item: `${SITE_URL}/learn` },
+        { '@type': 'ListItem', position: 3, name: 'AI 에이전트의 이해', item: PAGE_URL },
+      ],
+    },
+    {
+      '@type': ['Article', 'LearningResource'],
+      '@id': `${PAGE_URL}#article`,
+      headline: 'AI 에이전트의 이해',
+      description: DESCRIPTION,
+      url: PAGE_URL,
+      inLanguage: 'ko-KR',
+      dateModified: UPDATED_AT,
+      publisher: { '@id': ORG_ID },
+      image: `${SITE_URL}/og.png`,
+      learningResourceType: '개념 설명',
+      educationalLevel: '입문',
+      isAccessibleForFree: true,
+      about: sections.filter((item) => PUBLISHED_IDS.has(item.id)).map((item) => ({ '@type': 'Thing', name: item.title })),
+      citation: SOURCES.map((source) => source.url),
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': `${PAGE_URL}#faq`,
+      mainEntity: faq.map((item) => ({ '@type': 'Question', name: item.question, acceptedAnswer: { '@type': 'Answer', text: item.answer } })),
+    },
+    {
+      '@type': 'DefinedTermSet',
+      '@id': `${PAGE_URL}#glossary`,
+      name: 'AI 에이전트 용어 사전',
+      inLanguage: 'ko-KR',
+      hasDefinedTerm: glossary.map((term) => ({ '@type': 'DefinedTerm', name: term.term, description: term.definition, url: `${PAGE_URL}#${termAnchor(term.term)}` })),
+    },
+  ],
+};
 
 function Flow({ steps, label }: { steps: string[]; label: string }) {
   return (
@@ -108,6 +155,7 @@ export default function AiAgentPage() {
     <main>
       <SiteHeader />
       <OpenOnHash />
+      <JsonLd data={pageGraph} />
       <div className="section learn">
         <nav className="learn-breadcrumb" aria-label="현재 위치"><Link href="/learn">AI 배움터</Link> <span aria-hidden="true">/</span> AI 에이전트</nav>
         <header className="learn-hero">
