@@ -5,7 +5,7 @@ import { SiteHeader } from '../components/SiteHeader';
 import { JsonLd, ORG_ID, SITE_URL } from '../lib/site';
 
 const TITLE = 'AI 배움터 | 디지털라이프코칭센터';
-const DESCRIPTION = 'AI를 처음 배우는 분을 위한 공개 학습 자료입니다. 낯선 AI 용어와 개념을 쉬운 예시와 퀴즈로 알아보세요.';
+const DESCRIPTION = 'AI를 처음 배우는 분을 위한 공개 학습 자료입니다. 쉬운 예시와 시뮬레이션으로 AI의 작동 방식을 살펴보세요.';
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -13,11 +13,6 @@ export const metadata: Metadata = {
   alternates: { canonical: '/learn' },
   openGraph: { title: TITLE, description: DESCRIPTION, url: '/learn', siteName: '디지털라이프코칭센터', locale: 'ko_KR', type: 'website', images: [{ url: '/og.png', width: 1200, height: 630, alt: 'AI 배움터' }] },
 };
-
-// 배움터 콘텐츠 목록. 새 콘텐츠가 생기면 여기에 한 줄씩 더한다.
-const ITEMS = [
-  { href: '/learn/ai-agent', title: 'AI 에이전트의 이해', summary: '질문에 답하는 AI에서 목표를 수행하는 AI로. 에이전트의 뜻, 작동 원리, 구성 요소를 예시와 퀴즈로 배웁니다.', tags: ['기본', '퀴즈', '용어 사전 43개'] },
-];
 
 const pageGraph = {
   '@context': 'https://schema.org',
@@ -36,7 +31,7 @@ const pageGraph = {
       url: `${SITE_URL}/learn`,
       inLanguage: 'ko-KR',
       publisher: { '@id': ORG_ID },
-      hasPart: ITEMS.map((item) => ({ '@type': 'LearningResource', name: item.title, description: item.summary, url: `${SITE_URL}${item.href}` })),
+      hasPart: { '@type': 'LearningResource', name: 'AI 에이전트의 이해', url: SITE_URL + '/learn/ai-agent' },
     },
   ],
 };
@@ -50,20 +45,15 @@ export default function LearnPage() {
         <header className="learn-hero">
           <p className="eyebrow">AI LEARNING</p>
           <h1>AI 배움터</h1>
-          <p className="learn-lead">강의에서 자주 받는 질문과 낯선 AI 용어를 누구나 볼 수 있게 정리했습니다. <br />로그인 없이 자유롭게 읽고 복습하세요.</p>
+          <p className="learn-lead">{DESCRIPTION}</p>
         </header>
-        <ul className="learn-list">
-          {ITEMS.map((item) => (
-            <li key={item.href}>
-              <Link className="learn-list-card" href={item.href}>
-                <h2>{item.title}</h2>
-                <p>{item.summary}</p>
-                <span className="learn-list-tags">{item.tags.join(' · ')}</span>
-                <span className="review-more">읽어 보기 <span aria-hidden="true">→</span></span>
-              </Link>
-            </li>
-          ))}
-        </ul>
+        <section className="program-grid" aria-label="학습 자료">
+          <Link className="program-card" href="/learn/ai-agent">
+            <h2>AI 에이전트의 이해</h2>
+            <p>모델 벤치마킹 사례를 따라가며 AI가 다음 행동을 판단하는 과정과 안전하게 위임하는 방법을 익힙니다.</p>
+            <span className="review-more">학습 시작 <span aria-hidden="true">→</span></span>
+          </Link>
+        </section>
       </div>
       <SiteFooter />
     </main>
