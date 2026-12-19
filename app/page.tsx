@@ -7,14 +7,14 @@ import { SiteHeader } from './components/SiteHeader';
 import { reviewsHref } from './lib/catalog';
 
 const programs = [
-  { number: '01', key: 'work', title: '생성형 AI 실무 활용', lead: '반복 업무를 줄이고 결과물까지 완성하는 실습', description: 'ChatGPT와 다양한 생성형 AI 도구로 공고·자료 조사, 보고서와 홍보 문안 작성, 회의 정리, 자기소개서와 업무용 기획안을 직접 만들어봅니다.', meta: '2시간 특강 · 4~12시간 워크숍', tags: ['직장인', '공공기관', '청년'] },
+  { number: '01', key: 'work', title: '생성형 AI 실무 활용', lead: '반복 업무를 줄이고 결과물까지 완성하는 실습', description: '제미나이와 ChatGPT로 공고·자료 조사, 보고서와 홍보 문안 작성, 회의 정리, 자기소개서와 업무용 기획안을 직접 만들어봅니다.', meta: '2시간 특강 · 4~12시간 워크숍', tags: ['직장인', '공공기관', '청년'] },
   { number: '02', key: 'content', title: 'AI 콘텐츠 제작', lead: '기획부터 완성까지 경험하는 프로젝트 수업', description: 'AI 이미지, 숏폼, 홍보영상, 굿즈와 웹페이지를 직접 만들며 기관과 참여자의 이야기를 콘텐츠로 완성합니다.', meta: '4시간 원데이 · 다회차 프로젝트', tags: ['공공기관', '평생교육', '크리에이터'] },
   { number: '03', key: 'publish', title: 'AI 창작·출판 프로젝트', lead: '나의 이야기를 책과 작품으로 만드는 과정', description: '동화책, 시화집, 북아트를 기획하고 AI로 글과 이미지를 제작해 전시, 인쇄와 POD 출판까지 연결합니다.', meta: '6~24시간 프로젝트', tags: ['도서관', '복지기관', '시민 작가'] },
   { number: '04', key: 'literacy', title: 'AI·미디어 리터러시', lead: '기술 활용과 비판적 사고를 함께 배우는 교육', description: '생성형 AI의 원리와 영향, 가짜뉴스와 팩트체크, 저작권과 디지털 시민성을 대상의 눈높이에 맞춰 다룹니다.', meta: '2시간 특강 · 학기형 과정', tags: ['청소년', '교사', '시민'] },
 ];
 
 const cases = [
-  { type: 'AI 실무 활용', title: '프롬프트 설계부터 보고서까지', href: reviewsHref(undefined, 'work'), result: '업무에 필요한 질문과 프롬프트를 설계하고, 자료 조사·보고서 작성과 AI 홍보 영상 제작 기획까지 연결', client: '고양산업진흥원 · 한국생산성본부 · 한국폴리텍대학' },
+  { type: 'AI 실무 활용', title: '프롬프트 설계부터 보고서, 웹사이트, 영상까지', href: reviewsHref(undefined, 'work'), result: '업무에 필요한 질문과 프롬프트를 설계하고, 자료 조사·보고서 작성과 AI 홍보 영상 제작 기획까지 연결', client: '고양산업진흥원 · 한국생산성본부 · 한국폴리텍대학' },
   { type: 'AI 콘텐츠', title: '브랜드 홍보영상 프로젝트', href: reviewsHref(undefined, 'content'), result: '기관의 목적과 메시지를 정리해 AI 이미지·영상 홍보 결과물 제작', client: '한국언론진흥재단 · 고양시청소년재단 · 구로여성인력개발센터 · 군포시미디어센터 · 가람도서관 외 다수' },
   { type: '청년 커리어', title: 'AI와 함께 쓰는 자기소개서', href: reviewsHref(undefined, 'work'), result: '경험 분석부터 직무 맞춤형 자기소개서와 지원 전략 완성', client: '하나금융그룹 · 인하대학교 · 대구경북첨단벤처기업연합회 외' },
   { type: 'AI 실무 활용', title: 'AI로 설계하는 디지털라이프', href: reviewsHref('library'), result: '퇴직 이후의 삶과 활동을 AI 도구로 구체화', client: '김포풍무도서관 · 용인시평생학습관 · 강남평생학습센터 외 다수' },

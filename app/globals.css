@@ -132,6 +132,7 @@ footer a:focus-visible { outline-offset:2px; }
 .audience-card { display:flex; flex-direction:column; padding:30px; border:1px solid var(--line); border-radius:18px; }
 .audience-card h3 { margin:0 0 20px; font-size:26px; letter-spacing:-.04em; }
 .audience-card ul { margin:0 0 28px; padding-left:18px; color:var(--muted); line-height:1.9; }
+.course-tagline { display:block; margin-bottom:6px; color:var(--ink); font-size:14px; font-weight:700; line-height:1.6; word-break:keep-all; }
 .audience-actions { display:flex; flex-wrap:wrap; gap:10px; margin-top:auto; }
 .new-badge { display:inline-block; margin-left:8px; padding:3px 9px; border-radius:999px; background:var(--lime); color:var(--ink); font-size:11px; font-weight:800; }
 .audiences { padding-bottom:0; }
