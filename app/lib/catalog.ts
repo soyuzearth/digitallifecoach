@@ -12,6 +12,7 @@ export const reviews = reviewData.filter((review) => review.show).sort((a, b) =>
 
 type Course = {
   title: string;
+  tagline?: string; // 첫 화면 대상별 카드에서 과정 이름 아래에 나오는 부제
   topic: TopicKey;
   isNew?: boolean;
   summary?: string;
@@ -20,19 +21,22 @@ type Course = {
   tools?: string;
   who: string; // 안내에 보여주는 수강 대상
   posts?: string[]; // 블로그 글 번호. 공개(show: true)한 글만 링크로 나간다.
+  postTitles?: Record<string, string>; // 교육 안내의 링크 글자를 블로그 제목과 다르게 쓸 때만 넣는다. (글 번호: 글자)
 };
 
 // 안내글은 블로그 후기, 기존 홈페이지, 커리큘럼 페이지(slashpage.com/aistory)에 적힌 내용만 쓴다.
 // 근거가 없는 항목(시간, 금액, 실적 등)은 비워 둔다.
 const report: Course = {
-  title: '프롬프트 설계부터 보고서까지',
+  title: '프롬프트 설계부터 보고서, 웹사이트, 영상까지',
+  tagline: '보고서 한 편이 PPT, 발표 영상, 웹페이지로! 제미나이 하나로 끝까지',
   who: '공공기관 직원, 직장인, 청년',
   topic: 'report',
-  summary: '생성형 AI로 업무 생산성을 높이고 싶은 기관을 위한 실무 교육입니다.',
-  learn: ['업무용 프롬프트 대화법 실습', '자료 조사부터 보고서·기획안 작성까지', '홍보 문안, 카드뉴스, AI 이미지·홍보 영상 기획'],
-  output: '보고서, 기획안, 홍보 문안',
-  tools: '챗GPT, 제미나이',
-  posts: ['224413861897'],
+  summary: '자료 조사부터 보고서, 홍보물까지 제미나이 하나로 끝내는 실무 교육',
+  learn: ['보고서, PPT, 발표 영상, 웹페이지까지 제미나이 100% 활용하기', '업무용 프롬프트 대화법 실습', '자료 조사부터 보고서·기획안 작성까지', '홍보 문안, 카드뉴스, AI 이미지·홍보 영상 기획'],
+  output: '보고서, 발표 슬라이드(PPT), AI 내레이션 발표 영상, 웹 대시보드',
+  tools: '제미나이, 챗GPT',
+  posts: ['224514009852', '224413861897'],
+  postTitles: { '224514009852': '제미나이 100% 활용, 구글 워크스페이스 연동과 문서, PPT 발표, 영상, 대시보드 원스톱 제작기' },
 };
 const vibe: Course = {
   title: 'AI 바이브코딩',
@@ -145,7 +149,7 @@ const hasTopic = (review: Review, ...topics: TopicKey[]) => topics.some((topic) 
 // 첫 화면의 프로그램 4개. 새로 수집한 글도 주제나 제목 낱말로 자동으로 들어온다.
 export const programs: { key: string; title: string; courses: Course[]; match: (review: Review) => boolean }[] = [
   { key: 'work', title: '생성형 AI 실무 활용', courses: [report, vibe, agent, resume, study], match: (review) => hasTopic(review, 'report', 'vibe', 'agent', 'resume', 'study') },
-  { key: 'content', title: 'AI 콘텐츠 제작', courses: [vibe, musicVideo, oneDay], match: (review) => hasTopic(review, 'vibe') || /영상|숏폼|영화|뮤직비디오|굿즈/.test(review.title) },
+  { key: 'content', title: 'AI 콘텐츠 제작', courses: [vibe, musicVideo, oneDay], match: (review) => hasTopic(review, 'vibe') || (!hasTopic(review, 'report') && /영상|숏폼|영화|뮤직비디오|굿즈/.test(review.title)) },
   { key: 'publish', title: 'AI 창작·출판 프로젝트', courses: [storybook, poem, oneDay], match: (review) => /동화|시화|시쓰기|시와 |북아트|북커버/.test(review.title) },
   { key: 'literacy', title: 'AI·미디어 리터러시', courses: [mediaLiteracy, aiLiteracy], match: (review) => hasTopic(review, 'media') },
 ];
@@ -159,5 +163,5 @@ export function reviewsHref(target?: string, program?: string) {
 }
 
 export function coursePosts(course: Course) {
-  return (course.posts ?? []).flatMap((id) => reviews.filter((review) => review.link.endsWith(`/${id}`)));
+  return (course.posts ?? []).flatMap((id) => reviews.filter((review) => review.link.endsWith(`/${id}`)).map((review) => ({ ...review, title: course.postTitles?.[id] ?? review.title })));
 }
