@@ -15,6 +15,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  other: {
+    'business-profile-verification': 'ht9m4hJ9PKt-4SQMue5HVC_MMzcAv4CmsBJOhOzSoyY',
+  },
   metadataBase: new URL(SITE_URL),
   alternates: { canonical: '/' },
   title: '김미진 | AI·디지털 교육 전문가',
